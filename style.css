@@ -99,3 +99,14 @@ a,
 	color: #f00;
 	text-decoration: underline;
 }
+
+.navi-btn {
+	flex-grow: 1;
+	margin: 50px;
+	width: 100%;
+	color: #FFF;
+}
+
+.two-pics {
+	max-height: 600px;
+}
